@@ -1,11 +1,15 @@
 #include <stdio.h>
 
-int main() {
+int main()
+{
     int beauty = 37;
 
-    int demo3 = beauty * 3;
+    printf("What is special from 37 is when multiplied by multiples of 3, the result are amazing.\n");
 
-    printf("%d", demo3);
-
+    for (int i = 3; i <= 27; i += 3)
+    {
+        int demo = beauty * i;
+        printf("%d = %d\n", i, demo);
+    }
     return 0;
 }
